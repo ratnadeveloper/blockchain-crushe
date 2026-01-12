@@ -1,0 +1,16 @@
+{
+  "name": "crushhanzo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "crushex": "npx hardhat --config hanzoX.js run hitmanGate/crushex.js --network sepolia",
+    "hitman": "npx hardhat --config hanzoX.js run hitmanGate/hitman.js --network sepolia"
+  },
+  "dependencies": {
+    "web3": "^4.16.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  }
+}

@@ -1,0 +1,190 @@
+:root {
+  --crushex: #0b1220;
+  --crushe1: rgba(255, 255, 255, 0.08);
+  --crushe9: rgba(255, 255, 255, 0.14);
+  --crushor: rgba(233, 241, 255, 0.7);
+  --crushbit: #e9f1ff;
+
+  --hanzoid: #0ea5e9;
+  --hanzoX: #2563eb;
+  --hanzoCore: #16a34a;
+  --hanzofy: #dc2626;
+
+  --slogo: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --slogix: 14px;
+  --slogor: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  line-height: 1.5;
+  color: var(--crushbit);
+  background: radial-gradient(1200px 600px at 20% -10%, rgba(37, 99, 235, 0.45), transparent 55%),
+    radial-gradient(900px 500px at 100% 10%, rgba(14, 165, 233, 0.38), transparent 55%),
+    radial-gradient(700px 450px at 40% 110%, rgba(22, 163, 74, 0.22), transparent 55%),
+    var(--crushex);
+}
+
+.slogix {
+  width: min(1100px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.crushex {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: linear-gradient(90deg, rgba(37, 99, 235, 0.25), rgba(14, 165, 233, 0.18));
+  border-bottom: 1px solid var(--crushe9);
+  backdrop-filter: blur(10px);
+}
+
+.slogohitmanCore {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0;
+}
+
+.hanzoCore {
+  margin: 0;
+  font-size: clamp(18px, 3vw, 28px);
+  letter-spacing: 0.2px;
+}
+
+.slogor {
+  margin: 4px 0 0;
+  color: var(--crushor);
+  font-size: 14px;
+}
+
+.crushbit {
+  padding: 22px 0 40px;
+  display: grid;
+  gap: 18px;
+}
+
+.hitman, .hitmanVault {
+  background: var(--crushe1);
+  border: 1px solid var(--crushe9);
+  border-radius: var(--slogix);
+  box-shadow: var(--slogo);
+  padding: 18px;
+}
+
+.hitmanVault {
+  background: linear-gradient(180deg, rgba(37, 99, 235, 0.18), rgba(37, 99, 235, 0.08));
+}
+
+.sloget {
+  display: grid;
+  gap: 12px;
+}
+
+.slogohash {
+  display: grid;
+  gap: 6px;
+}
+
+input.slogix {
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: var(--slogor);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--crushbit);
+  outline: none;
+}
+
+input.slogix:focus {
+  border-color: rgba(14, 165, 233, 0.7);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.18);
+}
+
+button.hitmanCore,
+button.crushehitmanCore,
+button.crushehitman,
+button.slogocrush {
+  border: none;
+  border-radius: var(--slogor);
+  padding: 12px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease, filter 120ms ease, background 120ms ease;
+}
+
+button.hitmanCore {
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+  color: #06210f;
+}
+
+button.crushehitmanCore {
+  background: linear-gradient(90deg, rgba(22, 163, 74, 0.95), rgba(34, 197, 94, 0.95));
+  color: #06210f;
+}
+
+button.crushehitman {
+  background: linear-gradient(90deg, rgba(220, 38, 38, 0.95), rgba(239, 68, 68, 0.95));
+  color: #2b0707;
+}
+
+button.slogocrush {
+  background: linear-gradient(90deg, rgba(14, 165, 233, 0.95), rgba(37, 99, 235, 0.95));
+  color: #061426;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.hanzoFlux {
+  padding: 12px 14px;
+  border-radius: var(--slogix);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(14, 165, 233, 0.12);
+  color: var(--crushbit);
+}
+
+.slogohitman {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.14);
+  margin: 16px 0;
+}
+
+.slognet {
+  border: 1px dashed rgba(255, 255, 255, 0.25);
+  border-radius: var(--slogix);
+  padding: 14px;
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.slogo {
+  border-top: 1px solid var(--crushe9);
+  padding: 16px 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.hanzoid {
+  margin-top: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--slogix);
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+@media (max-width: 720px) {
+  .slogohitmanCore {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  button.hitmanCore {
+    width: 100%;
+  }
+}
